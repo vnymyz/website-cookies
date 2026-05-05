@@ -1,0 +1,106 @@
+/* Hero section */
+.hero-section {
+  background: linear-gradient(135deg, #fdf6ff 0%, #fff1f8 60%, #fff8f0 100%);
+  transition: background 0.3s;
+}
+.dark .hero-section {
+  background: linear-gradient(135deg, #1a0533 0%, #2d0a4e 60%, #1a102e 100%);
+}
+
+/* Product cards */
+.product-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  transition: all 0.3s;
+}
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(168, 85, 247, 0.15);
+  border-color: var(--accent);
+}
+
+/* Feature badge */
+.badge {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: white;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes floatCookie {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(6deg);
+  }
+}
+.fade-up {
+  animation: fadeUp 0.7s ease forwards;
+}
+.fade-up-delay {
+  animation: fadeUp 0.7s ease 0.2s forwards;
+  opacity: 0;
+}
+.fade-up-delay2 {
+  animation: fadeUp 0.7s ease 0.4s forwards;
+  opacity: 0;
+}
+.cookie-bob {
+  animation: floatCookie 4s ease-in-out infinite;
+}
+
+/* Section title */
+.section-title {
+  color: var(--text);
+}
+.section-sub {
+  color: var(--muted);
+}
+
+/* Buy button */
+.btn-buy {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: white;
+  width: 100%;
+  padding: 0.65rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 0.75rem;
+}
+.btn-buy:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+/* Why us section */
+.why-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  padding: 2rem;
+  text-align: center;
+  transition:
+    background 0.3s,
+    border-color 0.3s;
+}

@@ -1,0 +1,85 @@
+body {
+  font-family: "DM Sans", sans-serif;
+}
+h1,
+h2 {
+  font-family: "Playfair Display", serif;
+}
+
+/* Light */
+.page-bg {
+  background: #f8f4ff;
+}
+.card-bg {
+  background: #ffffff;
+}
+.text-main {
+  color: #1f2937;
+}
+.text-muted {
+  color: #9ca3af;
+}
+.table-header {
+  background: #f3e8ff;
+  color: #7c3aed;
+}
+.table-row {
+  border-color: #f3e8ff;
+}
+.table-row:hover {
+  background: #faf5ff;
+}
+.badge-price {
+  background: #f0fdf4;
+  color: #16a34a;
+}
+
+/* Dark */
+.dark .page-bg {
+  background: #0f051e;
+}
+.dark .card-bg {
+  background: #1e0a3c;
+}
+.dark .text-main {
+  color: #f3e8ff;
+}
+.dark .text-muted {
+  color: #a78bfa;
+}
+.dark .table-header {
+  background: rgba(168, 85, 247, 0.2);
+  color: #c084fc;
+}
+.dark .table-row {
+  border-color: rgba(168, 85, 247, 0.15);
+}
+.dark .table-row:hover {
+  background: rgba(168, 85, 247, 0.08);
+}
+.dark .badge-price {
+  background: rgba(16, 185, 129, 0.1);
+  color: #34d399;
+}
+
+* {
+  transition:
+    background-color 0.3s,
+    border-color 0.3s,
+    color 0.3s;
+}
+
+/* Alert animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.alert-anim {
+  animation: slideDown 0.3s ease;
+}

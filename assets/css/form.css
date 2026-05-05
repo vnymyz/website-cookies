@@ -1,0 +1,65 @@
+body {
+  font-family: "DM Sans", sans-serif;
+}
+h1,
+h2 {
+  font-family: "Playfair Display", serif;
+}
+
+.page-bg {
+  background: #f8f4ff;
+}
+.card-bg {
+  background: #ffffff;
+}
+.text-main {
+  color: #1f2937;
+}
+.text-muted {
+  color: #9ca3af;
+}
+.input-style {
+  background: #fff;
+  border: 1.5px solid #e9d5ff;
+  color: #374151;
+}
+.input-style:focus {
+  border-color: #a855f7;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.15);
+}
+.label-style {
+  color: #6b7280;
+}
+
+.dark .page-bg {
+  background: #0f051e;
+}
+.dark .card-bg {
+  background: #1e0a3c;
+}
+.dark .text-main {
+  color: #f3e8ff;
+}
+.dark .text-muted {
+  color: #a78bfa;
+}
+.dark .input-style {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1.5px solid rgba(168, 85, 247, 0.3);
+  color: #f3e8ff;
+}
+.dark .input-style:focus {
+  border-color: #c084fc;
+  box-shadow: 0 0 0 3px rgba(192, 132, 252, 0.15);
+}
+.dark .label-style {
+  color: #c4b5fd;
+}
+
+* {
+  transition:
+    background-color 0.3s,
+    border-color 0.3s,
+    color 0.3s;
+}

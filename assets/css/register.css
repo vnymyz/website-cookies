@@ -1,0 +1,89 @@
+body {
+  font-family: "DM Sans", sans-serif;
+}
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+}
+
+/* LIGHT MODE */
+.theme-bg {
+  background: linear-gradient(135deg, #fdf6ff 0%, #fff1f8 50%, #fff8f0 100%);
+}
+.card-bg {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+}
+.input-style {
+  background: #fff;
+  border: 1.5px solid #e9d5ff;
+  color: #374151;
+}
+.input-style:focus {
+  border-color: #a855f7;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.15);
+}
+.label-style {
+  color: #6b7280;
+}
+.text-main {
+  color: #1f2937;
+}
+.text-sub {
+  color: #9ca3af;
+}
+
+/* DARK MODE */
+.dark .theme-bg {
+  background: linear-gradient(135deg, #1a0533 0%, #2d0a4e 50%, #1a0a2e 100%);
+}
+.dark .card-bg {
+  background: rgba(30, 10, 60, 0.85);
+  backdrop-filter: blur(12px);
+}
+.dark .input-style {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1.5px solid rgba(168, 85, 247, 0.3);
+  color: #f3e8ff;
+}
+.dark .input-style:focus {
+  border-color: #c084fc;
+  box-shadow: 0 0 0 3px rgba(192, 132, 252, 0.15);
+}
+.dark .label-style {
+  color: #c4b5fd;
+}
+.dark .text-main {
+  color: #f3e8ff;
+}
+.dark .text-sub {
+  color: #a78bfa;
+}
+
+/* Cookie float animation */
+@keyframes floatCookie {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-18px) rotate(8deg);
+  }
+}
+.cookie-float {
+  animation: floatCookie 4s ease-in-out infinite;
+}
+.cookie-float-delay {
+  animation: floatCookie 4s ease-in-out infinite;
+  animation-delay: 1.5s;
+}
+
+/* Transition */
+* {
+  transition:
+    background-color 0.3s,
+    border-color 0.3s,
+    color 0.3s;
+}

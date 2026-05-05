@@ -1,0 +1,98 @@
+body {
+  font-family: "DM Sans", sans-serif;
+}
+h1,
+h2,
+h3,
+.serif {
+  font-family: "Playfair Display", serif;
+}
+
+/* ---- LIGHT MODE ---- */
+:root {
+  --bg: #fffaf5;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #9ca3af;
+  --accent: #a855f7;
+  --accent2: #ec4899;
+  --border: #f3e8ff;
+  --nav-bg: rgba(255, 255, 255, 0.85);
+}
+
+/* ---- DARK MODE ---- */
+.dark {
+  --bg: #0f051e;
+  --card: #1e0a3c;
+  --text: #f3e8ff;
+  --muted: #a78bfa;
+  --accent: #c084fc;
+  --accent2: #f472b6;
+  --border: rgba(168, 85, 247, 0.2);
+  --nav-bg: rgba(15, 5, 30, 0.85);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+
+nav.main-nav {
+  background: var(--nav-bg);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition:
+    background 0.3s,
+    border-color 0.3s;
+}
+
+.nav-link {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-link:hover {
+  color: var(--accent);
+}
+
+.nav-logo {
+  color: var(--accent);
+}
+
+.btn-login {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+.btn-login:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+.theme-toggle {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--border);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  transition: transform 0.2s;
+}
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
